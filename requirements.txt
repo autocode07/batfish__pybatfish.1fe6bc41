@@ -1,0 +1,12 @@
+attrs>=18.1.0
+deepdiff
+deprecated
+jupyter
+nbconvert
+nbformat
+pandas>=0.23.0
+python-dateutil
+requests
+requests-toolbelt
+simplejson
+six

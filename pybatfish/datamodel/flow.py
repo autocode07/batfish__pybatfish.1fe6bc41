@@ -138,11 +138,6 @@ class Flow(DataModelElement):
             if self.ingressVrf not in ["default", None] else ""
         return vrf_str
 
-    def _iface_str(self):
-        iface_str = " interface={}".format(self.ingressInterface) \
-            if self.ingressInterface is not None else ""
-        return iface_str
-
     def get_flag_str(self):
         # type: () -> str
         return "{}{}{}{}{}{}{}{}".format(self.tcpFlagsAck,

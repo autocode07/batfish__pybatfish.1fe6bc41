@@ -405,7 +405,7 @@ class RoutingStepDetail(DataModelElement):
 
 
 @attr.s(frozen=True)
-class Step(DataModelElement):
+class Step():
     """Represents a step in a hop.
 
     :ivar detail: Details about the step

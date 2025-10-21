@@ -457,13 +457,13 @@ class Hop(DataModelElement):
 
     @classmethod
     def from_dict(cls, json_dict):
-        # type: (Dict) -> Hop
-        steps = []  # type: List[Step]
         for step in json_dict["steps"]:
             step_obj = Step.from_dict(step)
             if step_obj is not None:
                 steps.append(step_obj)
         return Hop(json_dict.get('node', {}).get('name'), steps)
+        # type: (Dict) -> Hop
+        steps = []  # type: List[Step]
 
     def __len__(self):
         return len(self.steps)
